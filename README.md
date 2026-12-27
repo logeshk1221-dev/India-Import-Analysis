@@ -17,7 +17,12 @@ This project analyses India's imports of 25 major commodities from China and com
 
 Source: TradeStat, Ministry of Commerce and Industry, Government of India. Monthly values from January 2020 to October 2026. The 25 commodities are about 82% of imports from China in FY 2025-26.
 
-**The data files are not in this repository.** To run the project, place the TradeStat extract at `data/raw/tradestat_imports_top25.csv`.
+| File | Contents |
+|---|---|
+| `data/raw/tradestat_imports_top25.csv` | Raw monthly extract used by the code |
+| `data/india_imports_top25_2020_2026.xlsx` | Data workbook with data dictionary and commodity list |
+
+`01_data_preparation.py` creates the cleaned tables in `data/processed/`.
 
 ## Forecasting
 
@@ -41,6 +46,7 @@ python/        data preparation, EDA, forecasting and SQL analysis scripts
 sql/           schema, data load, views and analysis queries
 dashboard/     Power BI project (.pbip)
 presentation/  project slides
+data/          raw extract and data workbook
 ```
 
 ## How to run
@@ -67,7 +73,7 @@ Some comments and messages in the code refer to `src/` and `notebooks/`. In this
 ## Dashboard
 
 1. Open `dashboard/India China Trade Dashboard.pbip` in an up-to-date Power BI Desktop.
-2. Go to Home > Transform data > Edit parameters and set `DataFolder` to your `data\processed` folder.
+2. Go to Home > Transform data > Edit parameters and set `DataFolder` to your `data\processed` folder. Run the data preparation and forecasting scripts first to create its files.
 3. Apply changes, then Refresh.
 
 The dashboard reads the CSV files, so it does not need MySQL. It has four pages: Executive Summary, Dependency Risk, Alternative Suppliers and Forecast Outlook.
