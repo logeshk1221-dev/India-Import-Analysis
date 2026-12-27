@@ -1,0 +1,59 @@
+{
+  "name": "TradeNavy",
+  "dataColors": [
+    "#C8102E",
+    "#1F3A5F",
+    "#2A9D8F",
+    "#E9A23B",
+    "#6D597A",
+    "#457B9D",
+    "#8AB17D",
+    "#B56576",
+    "#7F8C8D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#1B263B",
+  "tableAccent": "#1F3A5F",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#DDE3EA"
+              }
+            },
+            "radius": 8
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#F3F5F8"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "India China Trade Dashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "2857dc94-60cf-5797-b821-3d616bd1dd24"
+  }
+}
